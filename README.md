@@ -2,7 +2,7 @@
 
 # Weight-Clamp
 
-![](/project.svg)
+![](/project.png)
 
 
 
